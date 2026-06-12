@@ -69,7 +69,7 @@ const allBlockSlugs = Array.isArray(value)
 
 Reproduction repository:
 
-https://github.com/jhb-software/payload-rest-blocks-missing-blocktype
+https://github.com/jhb-dev/payload-rest-blocks-missing-blocktype
 
 Relevant Payload source:
 - `packages/payload/src/fields/hooks/beforeChange/promise.ts` — block row matching with no `else` for unmatched rows
